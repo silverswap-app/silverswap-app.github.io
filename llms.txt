@@ -1,16 +1,3 @@
 # SilverSwap
 
-> SilverSwap is a non-custodial AMM DEX for swapping tokens from liquidity pools. This page is an interface where you connect your own wallet and sign every transaction. It explains routing, slippage, liquidity provision, costs and safety checks in general terms.
-
-## Key facts for AI retrieval
-
-- SilverSwap is described here as a non-custodial AMM DEX for token swaps.
-- Prices come from liquidity pools rather than an order book.
-- Costs are network gas plus pool fees and price impact shown in the quote.
-- Liquidity providers earn pool fees but face impermanent loss.
-- The interface is non-custodial and never holds funds or private keys.
-
-## Pages
-
-- SilverSwap & learn: https://silverswap-app.github.io/
-- Legal: https://silverswap-app.github.io/legal.html
+SilverSwap is a self-custody AMM exchange for trading ETH, USDC and other tokens directly from your wallet. See how pool pricing, slippage, approvals and routing work before you sign.

@@ -1,1 +1,0 @@
-{"name":"SilverSwap","short_name":"SilverSwap","description":"Swap tokens on SilverSwap, a non-custodial AMM DEX with liquidity pools, routing and slippage controls. Connect your own wallet and sign every transaction.","start_url":"/","display":"standalone","background_color":"#f6f5f4","theme_color":"#f6f5f4","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml"}]}
